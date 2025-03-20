@@ -21,3 +21,9 @@ You could be using an application that makes DNS requests through another protoc
 To fix this, just disable secure DNS in the application you're having problems with. Please keep in mind that this will reduce the privacy of your DNS requests, but I am working on a solution for this.
 
 If you find a service that DNSNet is not effectively filtering while other similar apps can, [please report an issue](https://github.com/t895/DNSNet/issues/new) and I'll work on a fix.
+
+## DNSNet is still blocking ads in a game even though I made an exception for it!
+
+Some games communicate with the app "Google Play Services" to retrieve data for ads. You'll need to make an exemption for it in the "Apps" page and then ads will start working again.
+
+> 🗒️ **Note:** Google Play Services is typically installed as a system app so you'll need to reveal it in the "Apps" page by selecting the filter icon next to the search icon and then tap the checkbox next to "System apps."
